@@ -1,10 +1,12 @@
-# AI business
+# AI business and monetisation
 
-| Educator / channel | Focus | Channel |
+| Creator / channel | Speciality | YouTube channel |
 |---|---|---|
-| Liam Ottley | Automation agencies | [Watch](https://www.youtube.com/@LiamOttley) |
-| Greg Isenberg | Startup ideas | [Watch](https://www.youtube.com/@GregIsenberg) |
-| Jono Catliff | Automation businesses | [Watch](https://www.youtube.com/@jonocatliff) |
-| Y Combinator | Startup education | [Watch](https://www.youtube.com/@ycombinator) |
-
-[Selected videos](10-full-length-courses.md)
+| Liam Ottley | AI agencies | [Visit channel](https://www.youtube.com/@LiamOttley) |
+| Greg Isenberg | AI startups | [Visit channel](https://www.youtube.com/@GregIsenberg) |
+| Jono Catliff | Automation businesses | [Visit channel](https://www.youtube.com/@jonocatliff) |
+| Jack Roberts | AI businesses | [Visit channel](https://www.youtube.com/@Itssssss_Jack) |
+| Y Combinator | Startup education | [Visit channel](https://www.youtube.com/@ycombinator) |
+| Patrick Dang | AI businesses | [Visit channel](https://www.youtube.com/@PatrickDang) |
+| David Ondrej | AI entrepreneurship | [Visit channel](https://www.youtube.com/@DavidOndrej) |
+| 9x | Business automation | [Visit channel](https://www.youtube.com/@go9x) |
