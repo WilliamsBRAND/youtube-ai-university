@@ -1,12 +1,15 @@
 # AI tools and productivity
 
-| Educator / channel | Focus | Channel |
+| Creator / channel | Speciality | YouTube channel |
 |---|---|---|
-| The AI Advantage | Everyday AI | [Watch](https://www.youtube.com/@aiadvantage) |
-| Skill Leap AI | Tool tutorials | [Watch](https://www.youtube.com/@SkillLeapAI) |
-| Tina Huang | Learning and careers | [Watch](https://www.youtube.com/@TinaHuang1) |
-| Jeff Su | Productivity | [Watch](https://www.youtube.com/@JeffSu) |
-| Matt Wolfe | Tool discovery | [Watch](https://www.youtube.com/@mreflow) |
-| How I AI | Workflows | [Watch](https://www.youtube.com/@howiaipodcast) |
-
-[Selected videos](10-full-length-courses.md)
+| Matt Wolfe | Tool discovery | [Visit channel](https://www.youtube.com/@mreflow) |
+| The AI Advantage | Everyday AI | [Visit channel](https://www.youtube.com/@aiadvantage) |
+| Jeff Su | Productivity | [Visit channel](https://www.youtube.com/@JeffSu) |
+| Skill Leap AI | Beginner tutorials | [Visit channel](https://www.youtube.com/@SkillLeapAI) |
+| Futurepedia | AI tools | [Visit channel](https://www.youtube.com/@futurepedia_io) |
+| Kevin Stratvert | Software tutorials | [Visit channel](https://www.youtube.com/@KevinStratvert) |
+| Paul J Lipsky | AI productivity | [Visit channel](https://www.youtube.com/@PaulJLipsky) |
+| How I AI | Workflows | [Visit channel](https://www.youtube.com/@howiaipodcast) |
+| Tina Huang | AI careers | [Visit channel](https://www.youtube.com/@TinaHuang1) |
+| Dan Kieft | AI tools | [Visit channel](https://www.youtube.com/@dankieft) |
+| Use New AI | Tool tutorials | [Visit channel](https://www.youtube.com/@usenewai) |
