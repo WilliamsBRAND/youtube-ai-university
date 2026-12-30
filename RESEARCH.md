@@ -1,9 +1,10 @@
-# Research and selection notes
+# Research notes
 
-Selection prioritizes structured education, practical demonstrations and clear explanations, not subscriber rankings.
+Channel-first directory, grouped by topic. Includes independent creators and educational organizations. Not a ranking. Some channels cover broader subjects. Individual handle verification remains incomplete.
 
-Direct sources checked in this update:
-- https://www.youtube.com/watch?v=Ey18PDiaAYI — Nate Herk, May 23, 2025, 8+ hours.
-- https://www.youtube.com/watch?v=EsTrWCV0Ph4 — Nick Saraev, March 7, 2026, 2+ hours.
-
-Other entries are curated from known educational channels and earlier research; not all URLs, durations or current channel handles were independently rechecked. No creator endorsement is implied. Report broken links through GitHub issues.
+Sources:
+- https://www.digitalocean.com/resources/articles/ai-youtubers
+- https://github.com/victor-explore/AI-Content-Creators
+- https://nutsnbots.app/ai-youtube-channels/
+- https://www.fadeadeniyi.com/guide/6-free-youtube-channels-to-learn-and-build-with-ai
+- https://www.youtube.com/@daveebbelaar
